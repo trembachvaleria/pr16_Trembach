@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "raid_management", "raid_management\raid_management.vcxproj", "{5B4C6BDD-F2B8-4FFC-B040-0B6FBD9DBAAD}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "game_server", "..\game_server\game_server.vcxproj", "{51224B42-7600-46E0-8E4F-CCDC9DE39972}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5B4C6BDD-F2B8-4FFC-B040-0B6FBD9DBAAD}.Debug|x64.ActiveCfg = Debug|x64
+		{5B4C6BDD-F2B8-4FFC-B040-0B6FBD9DBAAD}.Debug|x64.Build.0 = Debug|x64
+		{5B4C6BDD-F2B8-4FFC-B040-0B6FBD9DBAAD}.Debug|x86.ActiveCfg = Debug|Win32
+		{5B4C6BDD-F2B8-4FFC-B040-0B6FBD9DBAAD}.Debug|x86.Build.0 = Debug|Win32
+		{5B4C6BDD-F2B8-4FFC-B040-0B6FBD9DBAAD}.Release|x64.ActiveCfg = Release|x64
+		{5B4C6BDD-F2B8-4FFC-B040-0B6FBD9DBAAD}.Release|x64.Build.0 = Release|x64
+		{5B4C6BDD-F2B8-4FFC-B040-0B6FBD9DBAAD}.Release|x86.ActiveCfg = Release|Win32
+		{5B4C6BDD-F2B8-4FFC-B040-0B6FBD9DBAAD}.Release|x86.Build.0 = Release|Win32
+		{51224B42-7600-46E0-8E4F-CCDC9DE39972}.Debug|x64.ActiveCfg = Debug|x64
+		{51224B42-7600-46E0-8E4F-CCDC9DE39972}.Debug|x64.Build.0 = Debug|x64
+		{51224B42-7600-46E0-8E4F-CCDC9DE39972}.Debug|x86.ActiveCfg = Debug|Win32
+		{51224B42-7600-46E0-8E4F-CCDC9DE39972}.Debug|x86.Build.0 = Debug|Win32
+		{51224B42-7600-46E0-8E4F-CCDC9DE39972}.Release|x64.ActiveCfg = Release|x64
+		{51224B42-7600-46E0-8E4F-CCDC9DE39972}.Release|x64.Build.0 = Release|x64
+		{51224B42-7600-46E0-8E4F-CCDC9DE39972}.Release|x86.ActiveCfg = Release|Win32
+		{51224B42-7600-46E0-8E4F-CCDC9DE39972}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B36D435D-3DE6-44CF-8469-467736B23FA4}
+	EndGlobalSection
+EndGlobal

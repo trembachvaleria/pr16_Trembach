@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u043B\u0435\u0440\u0430\\OneDrive\\Desktop\\\u041F\u0440\u0430\u043A\u0442 16\\raid_management\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B4C6BDD-F2B8-4FFC-B040-0B6FBD9DBAAD}|raid_management\\raid_management.vcxproj|C:\\Users\\\u043B\u0435\u0440\u0430\\OneDrive\\Desktop\\\u041F\u0440\u0430\u043A\u0442 16\\raid_management\\raid_management\\raid_management.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5B4C6BDD-F2B8-4FFC-B040-0B6FBD9DBAAD}|raid_management\\raid_management.vcxproj|solutionrelative:raid_management\\raid_management.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51224B42-7600-46E0-8E4F-CCDC9DE39972}|..\\game_server\\game_server.vcxproj|C:\\Users\\\u043B\u0435\u0440\u0430\\OneDrive\\Desktop\\\u041F\u0440\u0430\u043A\u0442 16\\game_server\\game_server.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "game_server.cpp",
+              "DocumentMoniker": "C:\\Users\\\u043B\u0435\u0440\u0430\\OneDrive\\Desktop\\\u041F\u0440\u0430\u043A\u0442 16\\game_server\\game_server.cpp",
+              "RelativeDocumentMoniker": "..\\game_server\\game_server.cpp",
+              "ToolTip": "C:\\Users\\\u043B\u0435\u0440\u0430\\OneDrive\\Desktop\\\u041F\u0440\u0430\u043A\u0442 16\\game_server\\game_server.cpp",
+              "RelativeToolTip": "..\\game_server\\game_server.cpp",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAAAPYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-26T17:45:33.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "raid_management.cpp",
+              "DocumentMoniker": "C:\\Users\\\u043B\u0435\u0440\u0430\\OneDrive\\Desktop\\\u041F\u0440\u0430\u043A\u0442 16\\raid_management\\raid_management\\raid_management.cpp",
+              "RelativeDocumentMoniker": "raid_management\\raid_management.cpp",
+              "ToolTip": "C:\\Users\\\u043B\u0435\u0440\u0430\\OneDrive\\Desktop\\\u041F\u0440\u0430\u043A\u0442 16\\raid_management\\raid_management\\raid_management.cpp",
+              "RelativeToolTip": "raid_management\\raid_management.cpp",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-26T17:44:32.396Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
